@@ -7,7 +7,7 @@ a = 10
 try:
     print('Value of b : ',b)
 except NameError:
-    print('The Given variabale or object was undefined ')
+    print('The Given variable or object was undefined ')
 
 '''
 
