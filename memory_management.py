@@ -112,5 +112,14 @@ reference counting
 # print(c)
 
 
+# Another example 
 
+# import gc,sys
+# class Student():
+#     pass
 
+# student1 = Student()
+
+# student1.name="Alex" 
+
+# print(sys.getrefcount(Student))

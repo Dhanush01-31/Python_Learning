@@ -41,3 +41,19 @@ casting = int(name)
 '''
 
 #----------------------------------------------------------------------------------------------------------------------------------------------------
+
+# name = 'alex'
+
+# try:
+#     casting = bool(name)
+# except ValueError:
+#     print('Invalid datatype')
+
+# print(casting)
+
+
+# Example = bool([])
+# print('Result : ',Example)
+
+
+
